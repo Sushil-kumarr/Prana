@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment & local databases
+.env
+*.db
+*.db-shm
+*.db-wal
+backend/prana.db*
+
+# Uploaded images & OCR traineddata
+backend/uploads/
+*.traineddata
+
+# Expo & build artifacts
+.expo/
+.expo-test-dist/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
